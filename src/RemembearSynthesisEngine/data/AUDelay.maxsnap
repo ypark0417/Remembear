@@ -1,0 +1,22 @@
+{
+    "filetype": "C74Snapshot",
+    "version": 2,
+    "minorversion": 0,
+    "name": "AUDelay",
+    "origin": "AUDelay.auinfo",
+    "type": "AudioUnit",
+    "subtype": "AudioEffect",
+    "embed": 0,
+    "snapshot": {
+        "pluginname": "AUDelay.auinfo",
+        "plugindisplayname": "AUDelay",
+        "pluginsavedname": "",
+        "pluginsaveduniqueid": 1684044397,
+        "version": 1,
+        "isbank": 0,
+        "isbase64": 1,
+        "sliderorder": [],
+        "slidervisibility": [ 1, 0, 1, 1 ],
+        "blob": "183.hAGaoMGcv.i0AHv.DTfAGfPBJr.CT4VXsUFWsEla0YVXiQWcxUlbTQVXzEFUzkGbkc0b0IFc4AWYWYWYxMWZu4FVU4FcoQGakQlDgAGbr8DDr...............D.....fPHA......A7Cf......f.BgD......LfQpAF.RDVclgmDjUFa4AA.HTgFmvRL4DjRO42fHB.......DP..........z....................fh"
+    }
+}
