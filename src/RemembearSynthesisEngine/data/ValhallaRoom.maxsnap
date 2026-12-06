@@ -1,0 +1,22 @@
+{
+    "filetype": "C74Snapshot",
+    "version": 2,
+    "minorversion": 0,
+    "name": "ValhallaRoom",
+    "origin": "ValhallaRoom.vst3info",
+    "type": "VST3",
+    "subtype": "AudioEffect",
+    "embed": 0,
+    "snapshot": {
+        "pluginname": "ValhallaRoom.vst3info",
+        "plugindisplayname": "ValhallaRoom",
+        "pluginsavedname": "",
+        "pluginsaveduniqueid": 0,
+        "version": 1,
+        "isbank": 0,
+        "isbase64": 1,
+        "sliderorder": [],
+        "slidervisibility": [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
+        "blob": "1327.VMjLgXRA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.Ea0cVZtMEcgQWY9vSRC8Vav8lak4Fc9jSLw3hUMczXWEjKt3hYt3hKt.kKt3hKt3BS5gEcyQjKtvjciYTR5AkaA4hKtfjYTASUWElKDYVPE4hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKt3hKBcybUMTRSgjVJ4hKtXWdOMCLFElYXcUV30zUZUGMV8DZDk1R1gjPHsFMwfUcQYkVzMlUOgFUEUkQvHjSncSZOYlcoU0Y2YjVmcmQgcVRvDVcvXDR1cmUi01ZrElUUwlX4sVLgQGLogzcyfVSzQUZHYlKsI1ZMcUV5QCUXMWUV8DZPQUVrUjUiIWTsgjY5YkVy.SZHY2L3wTdLMDS14xPLYGTowDMDMUS4A0PMglKBIFdUYTVqcmUXQCLogjcyHDS2o1TNQiZS4DMpMUSvfzTNECUSwTLHIDRpUULXc1ZW8DZtj1R14xTLcmKSwzctLES1Q0PLcGU4wTdhMUSn4hPR81XFo0PUczX3fjPLQGU4wjcHMDS2wzTLAiY40DMlkFS2YVZHYFUVgEd2YEYLUjQisFLTo0LvjFR1MiTMglKBE1YQcUVSsFajsFLogjcyHUSn4hPgcVTWk0PIISX40zUOgFQosjcHIDRxUjQisFL5ElZIUEV5UkUOglKosjcpMDSz3xTNYmZ4wTLDMjS4oVZLQCTogjY1YEV5UkUSUWTFE0ZAczXtASZHY2LR0DZtfFUTkDUXkWSWMEL2YzXuEzQgQCLogjcyfGS4wTdLkGS4wjdLkFSwH1PMomKC4DZtfFUTcFLgESUrIFNHIDSz4xTNYmZCwDMtLkS4g0TLMCSS4DdpMTSn4BZTQ0YToUamY0TvbmQi8VPGEFMvjFR1MiPMoGTC0jdPMTSxH1TMAiYSwTdXkFRlgTQUgzZwjkamASXwTEahgCRBwDcTkGS1gzPLcGSSwDLlkWSzXVZLcmYogjYTYEV3cmUjM0ZrQ1ZvjFR1MiPLgmZCwDdpMDS3Y1PMQiKSwzLTkWS5gjPHsVQrIlbqICT3gSLhkGLogjcyHES14xPLYmKCwjcDMTSz3xTLcGVSwDZtHUVmkzQgQCL5ElZIUEV5UkUOglKosjcpMDSz3xTNYmZ4wTLDMjS4oVZLQCTogjYTYEV3cmUj0DNFkEQUYjX5clUOglKosjcHIDRqUDahI2ZxP0ZzXTV3fjPLQmKogjYPYkVrkkUik2ZwDFcvjFR2MiPLglKBMFMAcUV3fjPLQGTSwTLXkVSwf0TMEiX4wDdTMUSzfTZHYldVo0L2oWXoMmUOglKogjYTckVWslQYo2YV8DZhkGSvfjPHAyZFI0ZqESVtE0UOgFTo0jcHg2R43hKt3hKt3hKt3hKt3FUUMTUDQEdqw1XmE0UYQTQFM1YAAkKAgDUjYWQwHVdAAkKAwjKtLlKt3hKt3hKt3hYRUUSTEETIckVwTjQisVTTgkdEYDOujzPu0Fbu4VYtQmO77hUSQ0LPwVcmklaSQWXzUlO.."
+    }
+}

@@ -119,6 +119,7 @@ void loop() {
   if (switchState == 1 && lastSwitchState == 0) {
     toggleState = !toggleState;
     Serial.printf("Toggle %i\n", toggleState);
+    delay(1000);  // prevent accidental double-trigger
   }
   lastSwitchState = switchState;
   

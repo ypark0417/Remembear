@@ -163,12 +163,12 @@
             {
                 "box": {
                     "id": "obj-248",
-                    "linecount": 6,
+                    "linecount": 5,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 31.0, 1049.0, 327.0, 92.0 ],
-                    "text": "- Jittery FSR input -> smoothing\n- Need to make safety for ear switch: to not go to the next count when a section is not played\n- Reset control for each melody, bass layer\n- Expressive contorls: mapping one-to-many",
+                    "patching_rect": [ 31.0, 1049.0, 327.0, 78.0 ],
+                    "text": "- Need to make safety for ear switch: to not go to the next count when a section is not played\n- Reset control for each melody, bass layer\n- Expressive contorls: mapping one-to-many",
                     "textcolor": [ 1.0, 0.8323456645, 0.4732058644, 1.0 ]
                 }
             },
