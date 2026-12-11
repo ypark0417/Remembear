@@ -1,6 +1,6 @@
 # Remembear: A Plushie Instrument That Remembers Touch
 
-![Image: Remembear, the plushie instrument that remembers touch.](docs/images/remembear_thumbnail.png)
+![Image: Remembear, the plushie instrument that remembers touch.](docs/images/remembear_full.png)
 
 ## Project Description
 
