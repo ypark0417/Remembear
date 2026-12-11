@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 87.0, 1246.0, 929.0 ],
+        "rect": [ 34.0, 87.0, 1612.0, 929.0 ],
         "default_fontname": "SF Mono",
         "boxes": [
             {
@@ -123,9 +123,9 @@
                             "origname": "~/Documents/GitHub/Remembear/src/RemembearSynthesisEngine/patchers/Pitch & Echo.amxd",
                             "valuedictionary": {
                                 "parameter_values": {
-                                    "Dry/Wet": 51.0,
+                                    "Dry/Wet": 0.0,
                                     "EchoEnable": 1.0,
-                                    "EchoFeedback": 50.66929133858261,
+                                    "EchoFeedback": 11.692913385826685,
                                     "EchoMode": 1.0,
                                     "EchoSync": 12.0,
                                     "EchoTime": 1338.5826771653528,
@@ -163,9 +163,9 @@
                                         "origname": "~/Documents/GitHub/Remembear/src/RemembearSynthesisEngine/patchers/Pitch & Echo.amxd",
                                         "valuedictionary": {
                                             "parameter_values": {
-                                                "Dry/Wet": 51.0,
+                                                "Dry/Wet": 0.0,
                                                 "EchoEnable": 1.0,
-                                                "EchoFeedback": 50.66929133858261,
+                                                "EchoFeedback": 11.692913385826685,
                                                 "EchoMode": 1.0,
                                                 "EchoSync": 12.0,
                                                 "EchoTime": 1338.5826771653528,
@@ -192,6 +192,51 @@
                                         "filepath": "~/Documents/GitHub/Remembear/src/RemembearSynthesisEngine/data",
                                         "filepos": -1,
                                         "snapshotfileid": "d5df955701989eba585f8cfb8d4e915c"
+                                    }
+                                },
+                                {
+                                    "filetype": "C74Snapshot",
+                                    "version": 2,
+                                    "minorversion": 0,
+                                    "name": "Pitch & Echo.amxd",
+                                    "origin": "Pitch & Echo.amxd",
+                                    "type": "amxd",
+                                    "subtype": "Undefined",
+                                    "embed": 0,
+                                    "snapshot": {
+                                        "name": "Pitch & Echo.amxd",
+                                        "origname": "~/Documents/GitHub/Remembear/src/RemembearSynthesisEngine/patchers/Pitch & Echo.amxd",
+                                        "valuedictionary": {
+                                            "parameter_values": {
+                                                "Dry/Wet": 0.0,
+                                                "EchoEnable": 1.0,
+                                                "EchoFeedback": 11.692913385826685,
+                                                "EchoMode": 1.0,
+                                                "EchoSync": 12.0,
+                                                "EchoTime": 1338.5826771653528,
+                                                "Gain": 0.0,
+                                                "Glide": 0.0,
+                                                "Latency": 1.0,
+                                                "Quality": 3.0,
+                                                "Transp": 0.0,
+                                                "VibDepth": 100.0,
+                                                "VibDirection": 0.0,
+                                                "VibEnable": 1.0,
+                                                "VibNoiseAmount": 100.0,
+                                                "VibNoiseEnable": 1.0,
+                                                "VibOscAmount": 61.417322834645695,
+                                                "VibOscEnable": 0.0,
+                                                "VibRate": 100.0
+                                            }
+                                        },
+                                        "active": 1
+                                    },
+                                    "fileref": {
+                                        "name": "Pitch & Echo.amxd",
+                                        "filename": "Pitch & Echo.amxd_20261206.maxsnap",
+                                        "filepath": "~/Documents/GitHub/Remembear/src/RemembearSynthesisEngine/data",
+                                        "filepos": -1,
+                                        "snapshotfileid": "0e85ce4bd281f0790da4377037c075a0"
                                     }
                                 }
                             ]
@@ -242,7 +287,7 @@
                             "pluginname": "ValhallaRoom.vst3info",
                             "plugindisplayname": "ValhallaRoom",
                             "pluginsavedname": "",
-                            "pluginsaveduniqueid": 0,
+                            "pluginsaveduniqueid": -1143114023,
                             "version": 1,
                             "isbank": 0,
                             "isbase64": 1,
@@ -266,7 +311,7 @@
                                         "pluginname": "ValhallaRoom.vst3info",
                                         "plugindisplayname": "ValhallaRoom",
                                         "pluginsavedname": "",
-                                        "pluginsaveduniqueid": 0,
+                                        "pluginsaveduniqueid": -1143114023,
                                         "version": 1,
                                         "isbank": 0,
                                         "isbase64": 1,
@@ -288,29 +333,6 @@
                     "text": "vst~ C74_VST3:/ValhallaRoom",
                     "varname": "vst~[3]",
                     "viewvisibility": 1
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-255",
-                    "linecount": 23,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 2814.0, 90.0, 305.0, 350.0 ],
-                    "text": "talk about the instrument more conceptually as well - like the abstract\n\nlittle more comment on composition\n- inspiration, what I was going for\n- why this music for this instrument\n\ndon't look at the laptop\n- physically far away\n\nmore layer\n- sound scape\n  - like animal crossing environment\n  - seasons \n- delay\n- room reverb\n\ndouble trigger\n- In Arduino, let it delay for some time\n\nArduino - delay(20)\n\nNeed to WAIT AS TOUCH SETS THE MAX VALUE\n"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-239",
-                    "linecount": 30,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 2230.34495139122, 7.310351610183716, 483.0, 436.0 ],
-                    "text": "12/2\n\nperformance\n- gesture is clear\n- center with the projector\n- borrow headphone from the equipment room\n- perform standing\n- steer away from laptop\n- bring longer camera stand\n- RESTART MAX RIGHT BEFORE PERFORMANCE (weird alignment problem)\n- ITERATE THROUGH ALL EAR SWITCH BEFORE PERFORMANCE\n- maybe hold the bunny?\n\ndemo talk\n- good content\n- under 2min\n- comment on piece\n\ncomposition\n- thin: maybe delay (or other effect) increase over time\n- piece is nice\n- more story? (instrument change?)\n- short: another 2 min\n- speed up over time? (push it towards chaos?)\n   - like time runout in supermario\n   - In C section?\n\nHW\n- bring in instrument on Next week's class (Wed)\n- next HW due Friday",
-                    "textcolor": [ 1.0, 0.5781051517, 0.0, 1.0 ]
                 }
             },
             {
@@ -384,18 +406,6 @@
             },
             {
                 "box": {
-                    "fontface": 1,
-                    "id": "obj-297",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 31.0, 1026.0, 90.0, 21.0 ],
-                    "text": "FUTURE WORK",
-                    "textcolor": [ 1.0, 0.8323456645, 0.4732058644, 1.0 ]
-                }
-            },
-            {
-                "box": {
                     "id": "obj-296",
                     "maxclass": "message",
                     "numinlets": 2,
@@ -436,29 +446,6 @@
                     "outlettype": [ "signal" ],
                     "patching_rect": [ 2527.5863394737244, 2117.2414903640747, 90.0, 23.0 ],
                     "text": "sfrecord~ 2"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-248",
-                    "linecount": 5,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 31.0, 1049.0, 327.0, 78.0 ],
-                    "text": "- Need to make safety for ear switch: to not go to the next count when a section is not played\n- Reset control for each melody, bass layer\n- Expressive contorls: mapping one-to-many",
-                    "textcolor": [ 1.0, 0.8323456645, 0.4732058644, 1.0 ]
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-206",
-                    "linecount": 7,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 2744.827730178833, 460.344851732254, 150.0, 107.0 ],
-                    "text": "the drum doens't align at section b change\n\nback to section a (6) doesn't open the gate"
                 }
             },
             {
@@ -764,30 +751,6 @@
             },
             {
                 "box": {
-                    "id": "obj-286",
-                    "linecount": 4,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 31.034484386444092, 923.8095149993896, 320.0766282081604, 64.0 ],
-                    "text": "- Sometimes harmony Laverne keep ringing after reset\n- `prev` reads extra note (index 1) in front and doesn't reverse right away",
-                    "textcolor": [ 0.4500938654, 0.9813225865, 0.4743030667, 1.0 ]
-                }
-            },
-            {
-                "box": {
-                    "fontface": 1,
-                    "id": "obj-285",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 31.034484386444092, 901.1904675960541, 83.0, 21.0 ],
-                    "text": "KNOWN BUGS",
-                    "textcolor": [ 0.4500938654, 0.9813225865, 0.4743030667, 1.0 ]
-                }
-            },
-            {
-                "box": {
                     "id": "obj-276",
                     "maxclass": "message",
                     "numinlets": 2,
@@ -1039,30 +1002,6 @@
                     "patching_rect": [ 31.034484386444092, 105.17241930961609, 157.0, 21.0 ],
                     "text": "COMPOSITION FEATURES",
                     "textcolor": [ 0.8446564078, 0.5145705342, 1.0, 1.0 ]
-                }
-            },
-            {
-                "box": {
-                    "fontface": 1,
-                    "id": "obj-186",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 31.034484386444092, 767.5172815322876, 46.0, 21.0 ],
-                    "text": "NOTES",
-                    "textcolor": [ 0.4620226622, 0.8382837176, 1.0, 1.0 ]
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-183",
-                    "linecount": 5,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 31.034484386444092, 790.1363289356232, 327.0, 78.0 ],
-                    "text": "- `gate` doens't send anything on its own; only open/close; need to send data through right inlet for it to output anything\n- message with `;` is wireless send\n- `urn` generates random # without repeats",
-                    "textcolor": [ 0.4620226622, 0.8382837176, 1.0, 1.0 ]
                 }
             },
             {
@@ -3441,7 +3380,7 @@
                             "isbase64": 1,
                             "sliderorder": [],
                             "slidervisibility": [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
-                            "blob": "1696.VMjLgboA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.Ea0cVZtMEcgQWY9vSRC8Vav8lak4Fc9DSL0jiKMEkTZ4TRt3hKt3xY44jUXk1YVkkZ3TjX3UULhsVTxbUdQcEV5UULl8lSwD1bAISXzUEagoWPxA2aMIyUoclUXQ2XVkkZIcCb1kzUYkWUFMVYqwVXrgSLl4lVVokbUwVXmAiUYYFbZoUd3rVVm0jQiUWRWQ1PSAWXmAiUYYVN0fUczXzX3giQgIWUrIVYvXEV10zUlkVMVo0LHkDaEglVXASTxDFcEYUXq0jbt8VTF4hZ0XEVyUkQuYTRWk0ciUiXq0jQi8FNrEFbJUUV4UjUgY2cVoEciY0awjkQgc1XrYGQnoEVvDkLgQWQVE1ZMImauEkUtnVMVg0bUw1aJslQioWUrI1ZZ0VVxUTLYIzTHA2YUczX0QiUXMWUwXGZrYTVBAEbgcFLVkUaBslXqEDZQIWTW8VLYYTXmMFa1QDZZgELQISXzUjUgsVSx41aQEiKpUiUXMWUFAGT3DiX5EDZQIWTW8VLYYTXmMFa1UDZZgELQISXzUjUgsVSx41aQYTPpUiUXMWUVAmPqYzXlAEUYYWTGoUaNcUVoE0UZUGMFEWTUcEVzE0UZUSQFM1a3vVXqoUaYIWQwjkPSgDbmU0QiUGMVg0bUEicnwlQYUDTvE1YvXUVr4jZhACMwfkaUA2XrcmUX0VRLclaFY0X5gCagcFLVk0PKokVpkkKuQWQVE1ZYoTTuE0QZsVRW8VLYYTXmMFa1QDZZgELQISXzUjUgsVSx41aQESPpUiUXMWUr8VQmcjXmQiQYslVskkbEESVBkVVm4lQVMld3vVXmAiUYMzRZokZm4xazUjUgsVRJE0PiUiXq0jQi8FNrElZwPkV40jUuESVFE1YiwlcEglVXASTxDFcEYUXq0jbt8VTVIjZ0XEVyUEatgTPv7VdUECV5sVLgQWV0LELQcjXvD0UuESVFE1YiwlcDglVXASTxDFcEYUXq0jbt8VTrIjZ0XEVyUEavMUQFMFLIcEV5sVLgQWUvMFa2YEVskDSm4lQVMld3vVXmAiUYMzRZokZy4xazUjUgsVSZM0amc0awjkQgc1XrYmPnoEVvDkLgQWQVE1ZMI1awjkQgc1XrYmPnoEVvDkLgQWQVE1ZMI1awjkQgc1XrYmPnoEVvDkLgQWQVE1ZMI1awjkQgc1XrYmPnoEVvDkLgQWQVE1ZMI1awjkQgc1XrYmbB0lXq0zUYoGNvHldEYzXq0DVvkFNVElc3vVXqQiQiIDbJI1YIcEVyUkQisVRxHVSRAWU4gDQTEjUvM1Y2Y0XqkDSvg1ZFMFQUYjX5clUlslVWgkbUcUVHQEbXUGNwHldEg0awTjQgASUwfmKt3hKt3hKt3hKl8VZIc0Xz0jQZEjUvM1Y2Y0XqM2MOEmMJUjKB4hKtHlRYkVSEo0aYYzXAYEbic1cVM1ZII2apslQi4VUrIVPVA2XmcmUis1bL4hKt3hKt3hKt3BVJkEdqISUqE0UlslVWgkbUcUVKUWZ1sxQBMiKt3hKrYkQjYWQrElZEg0awTjQgASUwf2JtQ1S1EjRt3hKl8laA0VTucmQiEjUvM1Y2Y0XqkjYvA2ZFMldUwlXAACagoWQX8VLEYTXvTUL3sBTtQ1YCQjKt3hKvYGNwHldYQkVxE0UlslVWgkbUcUVKsxTx3RPt3hKt3hKsITahsVVTokbQckYqo0UXIWUWk0RqLzMt3hKt3hKt3BbJcUV4UjUgYWVpI1ZEckYqo0UXIWUWk0RqjVMlIjKt3hKt3xaZckVqMlLWk2ZrQ1ZvzFbu0jLWk1YVgEciYUVp0zMvYWRWkUdUYzXksFagwFNwXlaZYkVxUEagcFLVkUVGAyRLsFaXgWQrIFM3HET1EzQg8VSVgkdqESXzEDdTASPGIVcIczX0MCUXo2ZrM1ZAIkTz0zQigWUWE1ZzXzX4gCZP8VTWkUcHUUVywTUXMWPGE1ZQEyRIQCURQUPRsjYHQkV5UEaKQ2bwHFam0Fbu0jLWwVQwfkd3vlXzzDSuQWQVE1ZyokTNsFQUYldBgjPqYzXqUkMhs1cVkUZQcUVpgSQhgWUwH1ZQIyUoUTLX4VUF4hKtvyKIMzasA2atUlaz4COIUDYoQ2Pu4Fcx8FarUlb9.iK77RREQVZzMzatQmbuwFakImO77hUSQ0LPwVcmklaSQWXzUlO.."
+                            "blob": "1696.VMjLgboA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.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.iK77RREQVZzMzatQmbuwFakImO77hUSQ0LPwVcmklaSQWXzUlO.."
                         },
                         "snapshotlist": {
                             "current_snapshot": 0,
@@ -3465,7 +3404,7 @@
                                         "isbase64": 1,
                                         "sliderorder": [],
                                         "slidervisibility": [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
-                                        "blob": "1696.VMjLgboA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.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.iK77RREQVZzMzatQmbuwFakImO77hUSQ0LPwVcmklaSQWXzUlO.."
+                                        "blob": "1696.VMjLgboA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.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.iK77RREQVZzMzatQmbuwFakImO77hUSQ0LPwVcmklaSQWXzUlO.."
                                     },
                                     "fileref": {
                                         "name": "Bite",
@@ -7321,9 +7260,9 @@
                                         "origname": "~/Documents/GitHub/Remembear/src/RemembearSynthesisEngine/patchers/Pitch & Echo.amxd",
                                         "valuedictionary": {
                                             "parameter_values": {
-                                                "Dry/Wet": 51.0,
+                                                "Dry/Wet": 0.0,
                                                 "EchoEnable": 1.0,
-                                                "EchoFeedback": 50.66929133858261,
+                                                "EchoFeedback": 11.692913385826685,
                                                 "EchoMode": 1.0,
                                                 "EchoSync": 12.0,
                                                 "EchoTime": 1338.5826771653528,
@@ -7414,7 +7353,7 @@
                                         "isbase64": 1,
                                         "sliderorder": [],
                                         "slidervisibility": [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
-                                        "blob": "1696.VMjLgboA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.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.iK77RREQVZzMzatQmbuwFakImO77hUSQ0LPwVcmklaSQWXzUlO.."
+                                        "blob": "1696.VMjLgboA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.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.iK77RREQVZzMzatQmbuwFakImO77hUSQ0LPwVcmklaSQWXzUlO.."
                                     }
                                 }
                             ],
@@ -7432,7 +7371,7 @@
                                         "pluginname": "ValhallaRoom.vst3info",
                                         "plugindisplayname": "ValhallaRoom",
                                         "pluginsavedname": "",
-                                        "pluginsaveduniqueid": 0,
+                                        "pluginsaveduniqueid": -1143114023,
                                         "version": 1,
                                         "isbank": 0,
                                         "isbase64": 1,
@@ -7574,9 +7513,9 @@
                                                     "origname": "~/Documents/GitHub/Remembear/src/RemembearSynthesisEngine/patchers/Pitch & Echo.amxd",
                                                     "valuedictionary": {
                                                         "parameter_values": {
-                                                            "Dry/Wet": 51.0,
+                                                            "Dry/Wet": 0.0,
                                                             "EchoEnable": 1.0,
-                                                            "EchoFeedback": 50.66929133858261,
+                                                            "EchoFeedback": 11.692913385826685,
                                                             "EchoMode": 1.0,
                                                             "EchoSync": 12.0,
                                                             "EchoTime": 1338.5826771653528,
@@ -7667,7 +7606,7 @@
                                                     "isbase64": 1,
                                                     "sliderorder": [],
                                                     "slidervisibility": [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
-                                                    "blob": "1696.VMjLgboA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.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.iK77RREQVZzMzatQmbuwFakImO77hUSQ0LPwVcmklaSQWXzUlO.."
+                                                    "blob": "1696.VMjLgboA...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVMEUy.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.iK77RREQVZzMzatQmbuwFakImO77hUSQ0LPwVcmklaSQWXzUlO.."
                                                 }
                                             }
                                         ],
@@ -7685,7 +7624,7 @@
                                                     "pluginname": "ValhallaRoom.vst3info",
                                                     "plugindisplayname": "ValhallaRoom",
                                                     "pluginsavedname": "",
-                                                    "pluginsaveduniqueid": 0,
+                                                    "pluginsaveduniqueid": -1143114023,
                                                     "version": 1,
                                                     "isbank": 0,
                                                     "isbase64": 1,

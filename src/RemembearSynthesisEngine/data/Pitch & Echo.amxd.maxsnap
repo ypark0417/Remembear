@@ -12,9 +12,9 @@
         "origname": "~/Documents/GitHub/Remembear/src/RemembearSynthesisEngine/patchers/Pitch & Echo.amxd",
         "valuedictionary": {
             "parameter_values": {
-                "Dry/Wet": 51.0,
+                "Dry/Wet": 0.0,
                 "EchoEnable": 1.0,
-                "EchoFeedback": 50.66929133858261,
+                "EchoFeedback": 11.692913385826685,
                 "EchoMode": 1.0,
                 "EchoSync": 12.0,
                 "EchoTime": 1338.5826771653528,
