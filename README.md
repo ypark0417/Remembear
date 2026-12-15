@@ -4,7 +4,7 @@
 
 ## Project Description
 
-Remembear is a plushie digital musical instrument that remembers touch. Remembear aims to make musical composition easy and playful through the touch gestures on the plushie interface, an algorithmic composition engine inspired by the "town tune" 16-step sequencer of the *Animal Crossing* series, and a synthesis engine modeled on the voice structure of early Nintendo Entertainment System (NES) 8-bit music. The user's melodic motif received through the capacitive touch sensors is stored and transformed into a musical composition with clear aesthetic and structure. The system balances the creative contributions of the user and the computer during the collaborative composition process by applying compositional motif transformation techniques to the user's original note input, adding instrumental layers, and introducing distinct musical sections over time. The result is an instrument that uses tactile gestures to enable an easy and playful human-computer collaborative composition process while keeping the user's motif at the center of the music.
+Remembear is a plushie digital musical instrument that remembers touch. It aims to make musical composition easy and playful through touch gestures on the plushie interface, an algorithmic composition engine inspired by the 16-step “town tune” sequencer of the *Animal Crossing* series, and a synthesis engine modeled on the voice structure of early Nintendo Entertainment System (NES) 8-bit music. The algorithmic composition engine stores and transforms the user's touch input into a musical composition with a clear aesthetic and structure. It balances the creative contributions of the user and the computer by applying classical motif transformation techniques to the user's original note input, adding instrumental layers, and introducing distinct musical sections. The motif transformation techniques include tonal sequencing, augmentation, retrograde, and permutation. The result is an instrument that enables easy and playful human-computer co-creation while keeping the user's motif at the center of the music.
 
 Here is the [link to a demonstration video](https://youtu.be/Dh_AkyPHC1U?si=PF7qdP21LDtrpO6Y) playing the *Remembear Theme* composition.
 
@@ -75,7 +75,7 @@ Beyond melodic transformations, the algorithmic composition engine also implemen
 
 ## Result
 
-Remembear consistently composes a song with a clear musical structure and aesthetic from any motif input. Three aspects of the design contributed to this result. The step sequencer kept every layer aligned to a quantized rhythm and structure. The gradual addition of layers created musical development over time. The transitions between distinct sections gave the piece an overall musical arc. This suggests that the algorithmic composition engine supports the instrument's core purpose, which is to allow people to compose music in an easy, playful way.
+Remembear reliably composes a song with a clear musical structure and aesthetic from various motif input. Three aspects of the design contributes to this result. The step sequencer keep every layer aligned to a quantized rhythm and structure. The gradual addition of layers creates musical development over time. The transitions between distinct sections give the piece an overall musical arc. This suggests that the algorithmic composition engine supports the instrument's core purpose, which is to allow people to compose music in an easy, playful way.
 
 ## Limitations
 
